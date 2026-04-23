@@ -16,7 +16,7 @@ export class InicioComponent implements OnInit {
 
   //Me ejecuto cada vez carga el componente
   ngOnInit(): void {
-    this.nombre = 'Maria Antonieta';
+    this.nombre = 'Sergio Angel';
   }
 
   // Función Mostrar Modal
