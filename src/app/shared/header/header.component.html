@@ -4,6 +4,7 @@
   </div>
   <nav class="navbar">
     <ul>
+      <li><a [routerLink]="ROUTER_APP.PERFIL">Perfil</a></li>
       <li *appPermisos="['USER']">
         <a [routerLink]="ROUTER_APP.INICIO">Inicio</a>
       </li>

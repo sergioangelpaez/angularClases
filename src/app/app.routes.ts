@@ -9,11 +9,14 @@ import { AutenticacionComponent } from './auth/autenticacion/autenticacion.compo
 import { authGuard } from './core/guards/auth/auth.guard';
 import { VerUsuariosComponent } from './pages/usuarios/ver-usuarios/ver-usuarios.component';
 import { AgregarUsuariosComponent } from './pages/usuarios/agregar-usuarios/agregar-usuarios.component';
+import { PerfilComponent } from './pages/perfil/perfil.component';
 
 export const routes: Routes = [
+  { path: '', title: 'Inicio', component: InicioComponent },
+  { path: 'perfil', component: PerfilComponent },
   {
     path: 'auth',
-    title: 'Autenticación',
+    title: 'Inciar sesión',
     children: [{ path: 'login', component: AutenticacionComponent }],
   },
   {
@@ -22,7 +25,7 @@ export const routes: Routes = [
     canActivate: [authGuard],
     children: [
       // Path por defecto del path padre
-      { path: '', title: 'Inicio', component: InicioComponent },
+      { path: 'perfil', component: PerfilComponent },
       { path: 'servicio', title: 'Servicios', component: ServiciosComponent },
       {
         path: 'acercade',

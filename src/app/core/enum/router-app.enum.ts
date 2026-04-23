@@ -8,4 +8,5 @@ export enum ROUTER_APP {
   INICIO = 'inicio',
   SERVICIO = 'inicio/servicio',
   USUARIOS = 'inicio/usuarios',
+  PERFIL = '/perfil'
 }
